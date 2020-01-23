@@ -2,7 +2,7 @@
 
 | Name | Class ID | Email |
 | :------: | :------: | :------: |
-| Khalid Dhabbah| | kmdk2t@mail.umkc.edu |
+| Khalid Dhabbah| 10 | kmdk2t@mail.umkc.edu |
 
 # Introduction
 This ICP is about how to use IntelliJ and include libraries into it as well as how to use Github and push the project from the local system to Github using GitHub Desktop.
