@@ -1,4 +1,4 @@
-# Students Information
+# Student Information
 
 | Name | Class ID | Email |
 | :------: | :------: | :------: |
@@ -26,6 +26,8 @@ object ICP1 {
 }
 
 ```
+## Creating a Scala Project
+![image1](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP1/Documentation/Scala.PNG)
 
 ## Creating the repo and a folder for each ICP.
 ![image1](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP1/Documentation/Capture.PNG?raw=true)
