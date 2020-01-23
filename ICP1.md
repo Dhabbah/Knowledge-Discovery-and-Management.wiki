@@ -27,14 +27,8 @@ object ICP1 {
 
 ```
 
-## Creating the repo
-![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP1/Documentation/RepoCreation.JPG)
-## Creating a folder for each ICP.
-![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP1/Documentation/RepoCreation1.JPG)
-## The source and documentation directories.
-![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP1/Documentation/RepoCreation2.JPG)
-## Pusing the scource code for a simple page.
-![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP1/Documentation/RepoCreation3.JPG)
+## Creating the repo and a folder for each ICP.
+![image1](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP1/Documentation/Capture.PNG?raw=true)
 
 
 # Conclusion
