@@ -13,7 +13,7 @@ This ICP is about how to use IntelliJ and include libraries into it as well as h
 * 2- Pushing the project to it.
 
 # Design/Implementation
-Here is the code for the simple page.
+Here is the code for the simple Scala Project.
 ```sh
 /**
  * Illustrates a simple map in Scala
