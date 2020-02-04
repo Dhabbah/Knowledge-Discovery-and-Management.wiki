@@ -31,6 +31,9 @@ This ICP is about how to use NLP tools, such as CoreNLP, to perform part of spee
 
 # Design/Implementation
 
+# Part 1:
+
+
 # Part 2:
 
 - First, I installed the libraries.
