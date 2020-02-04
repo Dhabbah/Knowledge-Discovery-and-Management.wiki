@@ -33,6 +33,43 @@ This ICP is about how to use NLP tools, such as CoreNLP, to perform part of spee
 
 # Part 1:
 
+- First, I got my texts ready for my implementation.
+
+![image](test)
+
+- Then I imported the libraries that I used for this ICP and personal testing.
+
+![image](test)
+
+- Finally, I have done the tokenization.
+
+![image](test)
+
+***Output***
+
+![image](test)
+
+### a. Part-of-speech(POS) tagger
+
+For this task, I used ***nltk.pos_tag*** as shown below 
+
+![image](test)
+
+***Output***
+
+![image](test)
+
+### b. Named entity recognizer (NER)
+
+To tackle this one, I used ***nltk.ne_chunk()***
+
+![image](test)
+
+***Output***
+
+![image](test)
+
+### c. Co-reference resolution system
 
 # Part 2:
 
@@ -50,13 +87,13 @@ This ICP is about how to use NLP tools, such as CoreNLP, to perform part of spee
 
 ### a. Part-of-speech(POS) tagger
 
-I used po_tag to have the part of speech as shown below with its result.
+I used ***nlp.pos_tag()*** to have the part of speech as shown below with its result.
 
 ![image](test)
 
 ### b. Named entity recognizer (NER)
 
-I used ner function to get the named entity recognizer. The input and output are shown below.
+I used ***nlp.ner()*** function to get the named entity recognizer. The input and output are shown below.
 
 ![image](test)
 
