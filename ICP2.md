@@ -45,28 +45,29 @@ This ICP is about how to use NLP tools, such as CoreNLP, to perform part of spee
 
 ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-3.PNG)
 
-***Output***
-
-![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-4.PNG)
-
 ### a. Part-of-speech(POS) tagger
 
 For this task, I used ***nltk.pos_tag*** as shown below 
 
-![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-5.PNG)
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-4.PNG)
 
 ***Output***
 
-![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-6.PNG)
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-5.PNG)
 
 ### b. Named entity recognizer (NER)
 
 To tackle this one, I used ***nltk.ne_chunk()***
 
-![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-7.PNG)
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-6.PNG)
 
 ***Output***
 
+- For the first text, I draw the result as shown below 
+
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-7.PNG)
+
+- For the second text, I just printed it.
 ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-8.PNG)
 
 ### c. Co-reference resolution system
@@ -75,17 +76,17 @@ Since NLTK does not support coreference, I had to find another way to implement 
 There are some ways to it. One of them is using StanfordCoreNLP, which I have done in the second part. It is by using API. However, for this part, I am supposed not to use API, only libraries.
 The most recent one is using [neuralcoref](https://github.com/huggingface/neuralcoref), which also still has some bugs.
 
-![image](test)
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t1-9.PNG)
 
 # Part 2:
 
 - First, I installed the libraries.
 
-![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t2-1.PNG)
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t2-2.PNG)
 
 - Then I run the Stanford NLP Server in my end.
 
-![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t2-2.PNG)
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP2/Documentation/t2-1.PNG)
 
 - Finally, I connected with the API and loaded the file.
 
