@@ -55,18 +55,28 @@ I used po_tag to have the part of speech as shown below with its result.
 
 I used ner function to get the named entity recognizer. The input and output are shown below.
 
+![image](test)
+
 ### c. Co-reference resolution system
 
 For coreference, I initialized annotate to use annotators for ***coref*** as shown below
 
+![image](test)
+
 **Output**
+
+![image](test)
 
 
 ### d. Sentiment Analysis
 
 For the sentiment analysis, I have done the same, but instead of ***coref*** I used sentiment.
 
+![image](test)
+
 **Output**
+
+![image](test)
 
 # Conclusion
 That concludes my implementation for ICP 2.  I successfully met all the requirements, and I will continue to learn about the coming classes.
