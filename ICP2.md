@@ -31,6 +31,42 @@ This ICP is about how to use NLP tools, such as CoreNLP, to perform part of spee
 
 # Design/Implementation
 
+# Part 2:
+
+- First, I installed the libraries.
+
+![image](test)
+
+- Then I run the Stanford NLP Server in my end.
+
+![image](test)
+
+- Finally, I connected with the API and loaded the file.
+
+![image](test)
+
+### a. Part-of-speech(POS) tagger
+
+I used po_tag to have the part of speech as shown below with its result.
+
+![image](test)
+
+### b. Named entity recognizer (NER)
+
+I used ner function to get the named entity recognizer. The input and output are shown below.
+
+### c. Co-reference resolution system
+
+For coreference, I initialized annotate to use annotators for ***coref*** as shown below
+
+**Output**
+
+
+### d. Sentiment Analysis
+
+For the sentiment analysis, I have done the same, but instead of ***coref*** I used sentiment.
+
+**Output**
 
 # Conclusion
 That concludes my implementation for ICP 2.  I successfully met all the requirements, and I will continue to learn about the coming classes.
