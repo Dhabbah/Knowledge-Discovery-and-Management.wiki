@@ -89,7 +89,7 @@ Meronyms and Holonyms represent the part-whole relationship. The meronym represe
 # 3. Meronym (denotes a part of something)
 
 
-***Input***
+***Input/Output***
 
 ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t2-3.PNG)
 
