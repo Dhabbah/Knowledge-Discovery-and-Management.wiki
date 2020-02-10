@@ -56,7 +56,7 @@ This ICP is about how to use NLP tools. For this ICP, Information Extraction and
 
 - First, I installed the libraries.
 
-![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t2.PNG)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t2-0.PNG)
 
 **NOTE:** This part has two codes:
 - In the first one, I used for loop to print the whole list.
