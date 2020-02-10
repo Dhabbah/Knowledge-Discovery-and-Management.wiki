@@ -32,59 +32,55 @@ This ICP is about how to use NLP tools. For this ICP, Information Extraction and
 
 - First, I imported the libraries.
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t1-1.PNG)
 
 - Then I used the input function to let the user enter their text.
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t1-2.PNG)
 
 - Finally, I used Spacy to insert my text and get its attributes to do the Triplet Extraction.
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t1-3.PNG)
 
 
 ***Input***
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t1-4.PNG)
 
 
 ***Output***
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t1-5.PNG)
 
 # Part 2:
 
 - First, I installed the libraries.
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t2.PNG)
 
+**NOTE:** This part has two codes:
+- In the first one, I used for loop to print the whole list.
+- In the second code, I printed a specific once.
 
 ### Hyponym and Hypernym 
+
 In linguistics, a hyponym is a word or phrase whose semantic field is included within that of another word, its hyperonym or hypernym. In simpler terms, a hyponym is in a type-of relationship with its hypernym.
 
 # 1. Hyponym (a more specific concept)
 
 
-***Input***
+***Input/Output***
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t2-1.PNG)
 
-
-***Output***
-
-![image]()
 
 # 2. Hypernym (a more general concept)
 
 
-***Input***
+***Input/Output***
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t2-2.PNG)
 
-
-***Output***
-
-![image]()
 
 ### Meronym and Holonym 
 
@@ -95,36 +91,24 @@ Meronyms and Holonyms represent the part-whole relationship. The meronym represe
 
 ***Input***
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t2-3.PNG)
 
-
-***Output***
-
-![image]()
 
 # 4. Holonym (denotes membership to something)
 
 
-***Input***
+***Input/Output***
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t2-4.PNG)
 
-
-***Output***
-
-![image]()
 
 # 5. Entailment (denotes how verbs are involved)
 
 
-***Input***
+***Input/Output***
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP3/Documentation/t2-5.PNG)
 
-
-***Output***
-
-![image]()
 
 
 # Conclusion
