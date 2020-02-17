@@ -29,76 +29,76 @@ I have implemented the following transformations and actions:
 
 - First, I imported the libraries.
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/1.PNG)
 
 - Then I loaded the data inside **SparkContext**
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/2.PNG)
 
 - Finally, I retrieved the data using the ***collect*** action.
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/3.PNG)
 
 
 ### Doing mapreduce function to show how many females and males
 
 **Input**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/4.PNG)
 
 **Output**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/5.PNG)
 
 ### Doing mapreduce function to show how many people have a partner
 
 **Input**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/6.PNG)
 
 **Output**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/7.PNG)
 
 **- I used the take and count beside the collect actions in here**
 
 ### using take
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/8.PNG)
 
 ### Using count
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/9.PNG)
 
 ### Returning a new dataset that contains the distinct elements of the source dataset
 
 **Input**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/10.PNG)
 
 **Output**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/11.PNG)
 
 ### Returning the customerID, InternetService, and MonthlyCharges using flatMap
 
 **Input**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/12.PNG)
 
 **Output**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/13.PNG)
 
 ### Returning a new dataset formed by selecting an element from the source 
 
 **Input**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/14.PNG)
 
 **Output**
 
-![image](a)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP4/Documentation/15.PNG)
 
 
 # Conclusion
