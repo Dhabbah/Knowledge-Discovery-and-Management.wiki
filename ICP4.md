@@ -10,7 +10,7 @@ This ICP is an introduction to Spark programming using its functionalities.
 # Objectives
 
 ### Create a Spark project, to perform the data analysis on the given data file
-- Perform at least 3 transformations and 3 actions on the datafile**
+- Perform at least 3 transformations and 3 actions on the datafile
 
 # Design/Implementation
 
@@ -103,3 +103,7 @@ I have implemented the following transformations and actions:
 
 # Conclusion
 That concludes my implementation for ICP 4.  I successfully met all the requirements, and I will continue to learn about the coming classes.
+
+# Reference
+- Source Code (https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP4/Source/ICP4.ipynb)
+- RDD Programming Guide (https://spark.apache.org/docs/latest/rdd-programming-guide.html)
