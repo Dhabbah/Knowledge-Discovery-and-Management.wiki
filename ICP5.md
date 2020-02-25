@@ -33,73 +33,73 @@ This ICP is about information Retrieval (TFIDF), which stands for Term Frequency
 
 - First, I imported the libraries.
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/1.PNG)
 
 - Then I used five documents.
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/2.PNG)
 
 - I Extracted features from the texts in a bucket.
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/3.PNG)
 
 - I removed the duplicate words.
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/4.PNG)
 
 - I created a dictionary of words.
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/5.PNG)
 
 - I used the stopwords module to remove the useless words and find the Term Frequency (TF) and Inverse Data Frequency (IDF)
 
 ### TF
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/6.PNG)
 
 **Output**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/7.PNG)
 
 ### IDF
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/8.PNG)
 
 **Output**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/9.PNG)
 
 
 ### Find out the top TF-IDF words for the above input
 
 **Input**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/10.PNG)
 
 **Output**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/11.PNG)
 
 ### Find out the top TF-IDF words for the lemmatized input
 
 **Input**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/12.PNG)
 
 **Output**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/13.PNG)
 
 
 ### Find out the top TF-IDF words for the n-gram based input
 
 **Input**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/14.PNG)
 
 **Output**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/15.PNG)
 
 # Part 2
 
@@ -109,39 +109,41 @@ This ICP is about information Retrieval (TFIDF), which stands for Term Frequency
 
 **Input**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/16.PNG)
 
 **Output**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/17.PNG)
 
 ### Try with Lemmatization
 
 **Input**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/18.PNG)
 
 **Output**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/19.PNG)
 
 
 ### Try with N-Grams
 
 **Input**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/20.PNG)
 
 **Output**
 
-![image]()
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/21.PNG)
 
 ### The comparative from the above result
 
+| A| B | C |
+| :------: | :------: | :------: |
+| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/17.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/19.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/21.PNG) |
 
 # Conclusion
 That concludes my implementation for ICP 5.  I successfully met all the requirements, and I will continue to learn about the coming classes.
 
 # Reference
-- Source Code (https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP4/Source/ICP4.ipynb)
-- RDD Programming Guide (https://spark.apache.org/docs/latest/rdd-programming-guide.html)
+- Source Code (https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Source/ICP5.ipynb)
