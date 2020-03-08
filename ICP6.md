@@ -9,9 +9,9 @@ This ICP is Latent Dirichlet allocation (LDA). It is a model that generates a st
 
 # Objectives
 
-### Find open-source text data and run the source code on this new data with a different number of topics and words and show pyLDAvis visualization.
+- Find open-source text data and run the source code on this new data with a different number of topics and words and show pyLDAvis visualization.
 
-### Write down the differences/similarities you observed while running the model on a different number of topics and words.
+- Write down the differences/similarities you observed while running the model on a different number of topics and words.
 
 # Design/Implementation
 
