@@ -21,6 +21,7 @@ This ICP is about information Retrieval (TFIDF), which stands for Term Frequency
 
 ## Write a simple spark program to read a dataset and find the W2V Synonyms for the top TF-IDF Words.
 
+
 ### Tasks
 - Try without NLP.
 - Try with lemmatization.
@@ -104,6 +105,16 @@ This ICP is about information Retrieval (TFIDF), which stands for Term Frequency
 # Part 2
 
 ## Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
+
+### the W2V Synonyms
+
+**Input**
+
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/u1.PNG)
+
+**Output**
+
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP5/Documentation/u2.PNG)
 
 ### Try without NLP
 
