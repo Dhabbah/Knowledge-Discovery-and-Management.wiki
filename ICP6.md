@@ -58,18 +58,18 @@ topics = ldamodel.print_topics(num_words=10)
 
 | Part 1: 4 topics and 10 words | Part 2: 7 topics and 4 words |
 | :------: | :------: |
-| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part1/4-1.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part2/1.PNG)|
+| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part1/4-1.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part2/4.PNG)|
 
 ### Write down the differences/similarities you observed while running the model on a different number of topics and words.
 
 **Similarities/Differences**
 
-- From the Intertopic Distance Map section, there is a mixture over ***topic 1*** and ***topic 2***. This occurred in part 1 and part 2 whereas there is a slightly different in part 2. The mixture went over topic 7 as well. This is because I had more topics in part 2 than part 1.
+- From the Intertopic Distance Map section, there is a mixture over ***topic 1*** and ***topic 2***. This occurred in part 1 whereas, in Part 2, there is a dramatic difference. The mixture went over topics 1 and 4. Not only that but also there was another mixture over topics 2, 5 and 7. This is because I had more topics in part 2 than part 1.
  
 | Part 1 | Part 2|
 | :------: | :------: |
-| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part1/6.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part2/3.PNG)|
-| ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP6/Documentation/Part1/g3.gif) | ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP6/Documentation/Part2/g2.gif)|
+| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part1/g.gif) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part2/g.gif)|
+| ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP6/Documentation/Part1/g3.gif) | ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP6/Documentation/Part2/g1.gif)|
 
 - When I change the words' number, I notice there was a difference in the similarities of the words that appeared at the Top-30 Most Salient Terms. I think this is due to the dataset I had while chaining the number of words. Multiple outputs with the different numbers of words are shown below.
 
