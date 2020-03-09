@@ -62,14 +62,9 @@ topics = ldamodel.print_topics(num_words=10)
 
 - From the Intertopic Distance Map section, there is a mixture over ***topic 1*** and ***topic 2***. This occurred in part 1 and part 2 whereas there is a slightly different in part 2. The mixture went over topic 7 as well. This is because I had more topics in part 2 than part 1.
  
-**Input**
-
-![image]()
-
-**Output**
-
-![image]()
-
+| Part 1 | Part 2|
+| :------: | :------: |
+| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/6.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/3.PNG)|
 
 
 
