@@ -20,15 +20,48 @@ This ICP is Latent Dirichlet allocation (LDA). It is a model that generates a st
 
 ### Running the source code on this new data with a different number of topics and words and show pyLDAvis visualization.
 
-![image]()
+I have run the source code with two different topics and words, which shown in the table below.
+
+| # | Topics | Words |
+| :------: | :------: | :------: |
+| 1 | 4 | 10 |
+| 2 | 7 | 4 |
+
+**Input**
+
+- Source code for the number of topics.
+
+```!
+#LDA
+t1 = time.time()
+ldamodel = gensim.models.ldamodel.LdaModel(corpus, num_topics = 4, id2word=dictionary, passes=15)
+t2 = time.time()
+print("Time to clean and tokenize", len(reviews_df), "tweet:", (t2-t1)/60, "min")
+```
+
+- Source code for the number of words.
+
+```!
+#saving the model
+ldamodel.save('model_combined.gensim')
+topics = ldamodel.print_topics(num_words=10)
+```
 
 - Visualization.
 
-![image]()
+### Part 1: 4 topics and 10 words.
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/4-1.PNG)
+
+### Part 2: 7 topics and 4 words.
+![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/1.PNG)
 
 
 ### Write down the differences/similarities you observed while running the model on a different number of topics and words.
 
+**Similarities/Differences**
+
+- From the Intertopic Distance Map section, there is a mixture over ***topic 1*** and ***topic 2***. This occurred in part 1 and part 2 whereas there is a slightly different in part 2. The mixture went over topic 7 as well. This is because I had more topics in part 2 than part 1.
+ 
 **Input**
 
 ![image]()
