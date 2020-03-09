@@ -2,7 +2,7 @@
 
 | Name | Class ID | Email |
 | :------: | :------: | :------: |
-| Khalid Dhabbah| 4 | kmdk2t@mail.umkc.edu |
+| Khalid Dhabbah | 4 | kmdk2t@mail.umkc.edu |
 
 # Introduction
 This ICP is Latent Dirichlet allocation (LDA). It is a model that generates a statistical of observations to illustrate the data similarities.
@@ -58,7 +58,7 @@ topics = ldamodel.print_topics(num_words=10)
 
 | Part 1: 4 topics and 10 words | Part 2: 7 topics and 4 words |
 | :------: | :------: |
-| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/4-1.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/1.PNG)|
+| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part1/4-1.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part2/1.PNG)|
 
 ### Write down the differences/similarities you observed while running the model on a different number of topics and words.
 
@@ -68,9 +68,16 @@ topics = ldamodel.print_topics(num_words=10)
  
 | Part 1 | Part 2|
 | :------: | :------: |
-| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/6.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/3.PNG)|
-| ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP6/Documentation/Part1/g3.gif) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/3.PNG)|
+| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part1/6.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part2/3.PNG)|
+| ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP6/Documentation/Part1/g3.gif) | ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP6/Documentation/Part2/g2.gif)|
 
+- When I change the words' number, I notice there was a difference in the similarities of the words that appeared at the Top-30 Most Salient Terms. I think this is due to the dataset I had while chaining the number of words. Multiple outputs with the different numbers of words are shown below.
+
+| 4 Topics and 8 Words | 4 Topics and 10 Words| 4 Topics and 15 Words |
+| :------: | :------: |  :------: |
+| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part1/4-1.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part1/8.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/Part1/15.PNG) |
+
+- I also noticed that by increasing the number of words the topics got closer to each other, which concludes that **each document can be described by a distribution of topics and each topic can be described by a distribution of words**. 
 
 # Conclusion
 That concludes my implementation for ICP 6.  I successfully met all the requirements, and I will continue to learn about the coming classes.
