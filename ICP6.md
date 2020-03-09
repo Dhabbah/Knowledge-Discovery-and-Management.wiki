@@ -72,4 +72,4 @@ topics = ldamodel.print_topics(num_words=10)
 That concludes my implementation for ICP 6.  I successfully met all the requirements, and I will continue to learn about the coming classes.
 
 # Reference
-- Source Code ()
+- Source Code (https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Source/ICP6.ipynb)
