@@ -27,6 +27,13 @@ I have run the source code with two different topics and words, which shown in t
 | 1 | 4 | 10 |
 | 2 | 7 | 4 |
 
+I also run ***Part 1*** with two different numbers of words.
+
+| # | Topics | Words |
+| :------: | :------: |  :------: |
+| Part 1 | 4 | 8 |
+| Part 1 | 4 | 15 |
+
 **Input**
 
 - Source code for the number of topics.
@@ -49,12 +56,9 @@ topics = ldamodel.print_topics(num_words=10)
 
 - Visualization.
 
-### Part 1: 4 topics and 10 words.
-![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/4-1.PNG)
-
-### Part 2: 7 topics and 4 words.
-![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/1.PNG)
-
+| Part 1: 4 topics and 10 words | Part 2: 7 topics and 4 words |
+| :------: | :------: |
+| ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/4-1.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/1.PNG)|
 
 ### Write down the differences/similarities you observed while running the model on a different number of topics and words.
 
@@ -65,7 +69,7 @@ topics = ldamodel.print_topics(num_words=10)
 | Part 1 | Part 2|
 | :------: | :------: |
 | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/6.PNG) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/3.PNG)|
-
+| ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP6/Documentation/Part1/g3.gif) | ![image](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Documentation/3.PNG)|
 
 
 # Conclusion
