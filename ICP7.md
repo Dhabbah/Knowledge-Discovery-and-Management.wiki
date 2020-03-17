@@ -31,7 +31,7 @@ For this ICP, I used the students and teachers as an example to create an ontolo
 | Program | Software Engineering | Data Science | Bioinformatics |
 | Person | Teacher | Student | | |
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/1.JPG)
 
 - Then I have created some object properties as listed below:
 
@@ -42,7 +42,7 @@ For this ICP, I used the students and teachers as an example to create an ontolo
 |teaches|
 |studies|
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/2.JPG)
 
 **Note:** for each object, I gave domains and ranges.
 
@@ -50,24 +50,59 @@ For this ICP, I used the students and teachers as an example to create an ontolo
 
 - After that, I add some Data properties like shown below with its domains and ranges.
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/3.gif)
 
 ### Report the triplets
 
 - The next is about the individuals; I have created 18 individuals as triplets.
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/4.JPG)
+
+### SPARQL Queries
+
+***I used the queries to find the subjects, objects, etc.***
+
+- Finding the subjects and objects
+ 
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s1.JPG)
+
+- Finding the subjects
+
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s2.JPG)
+
+- Finding the subjects predicates
+
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s5.JPG)
+
+- Finding the objects
+
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s3.JPG)
+
+- Finding the objects predicates
+
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s6.JPG)
+
+
+- Finding the predicates
+
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s4.JPG)
+
+- Finding subjects and predicates and objects
+
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s5.JPG)
+
+
 
 ### Part 2
 
-- Visualization.
+- Visualization
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/5.JPG)
 
-![image]()
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/6.gif)
 
 # Conclusion
 That concludes my implementation for ICP 7.  I successfully met all the requirements, and I will continue to learn about the coming classes.
 
 # Reference
-- Source Code ([here](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP6/Source/ICP6.ipynb))
+- Source Code ([here](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP7/Source/cs.owl))
