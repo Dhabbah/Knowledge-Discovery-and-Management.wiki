@@ -20,6 +20,10 @@ This ICP is about using the tool Protege, which is used for creating ontologies.
 
 For this ICP, I used the students and teachers as an example to create an ontology.
 
+## Part 1
+
+### Report the entities
+
 - First I have created Two classes; one is for the program, and the other one is for the person.
  
 | Class Name | SubClass | SubClass | SubClass |
@@ -42,11 +46,25 @@ For this ICP, I used the students and teachers as an example to create an ontolo
 
 **Note:** for each object, I gave domains and ranges.
 
+### Report the predicates
+
 - After that, I add some Data properties like shown below with its domains and ranges.
 
+![image]()
+
+### Report the triplets
+
+- The next is about the individuals; I have created 18 individuals as triplets.
+
+![image]()
+
+### Part 2
 
 - Visualization.
 
+![image]()
+
+![image]()
 
 # Conclusion
 That concludes my implementation for ICP 7.  I successfully met all the requirements, and I will continue to learn about the coming classes.
