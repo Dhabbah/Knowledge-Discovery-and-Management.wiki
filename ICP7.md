@@ -64,32 +64,32 @@ For this ICP, I used the students and teachers as an example to create an ontolo
 
 - Finding the subjects and objects
  
-![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s1.JPG)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/sq1.JPG)
 
 - Finding the subjects
 
-![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s2.JPG)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/sq2.JPG)
 
 - Finding the subjects predicates
 
-![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s5.JPG)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/sq5.JPG)
 
 - Finding the objects
 
-![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s3.JPG)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/sq3.JPG)
 
 - Finding the objects predicates
 
-![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s6.JPG)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/sq6.JPG)
 
 
 - Finding the predicates
 
-![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s4.JPG)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/sq4.JPG)
 
 - Finding subjects and predicates and objects
 
-![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/s5.JPG)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP7/Documentation/sq5.JPG)
 
 
 
