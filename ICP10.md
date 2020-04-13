@@ -28,22 +28,22 @@ For this model, the train and test were split into 80/20.
 
 ***Input***
 
-![image](image)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP10/Documentation/i1.JPG)
 
 ***Output***
 
-![image](image)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP10/Documentation/o1.JPG)
 
 
 ### Changing the train & test ratio to 0.6
 
 ***Input***
 
-![image](image)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP10/Documentation/i2.JPG)
 
 ***Output***
 
-![image](image)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP10/Documentation/o2.JPG)
 
 ### Comparison and Explaining
 
@@ -55,7 +55,7 @@ The difference between the first model and the second when changing the ratio is
 | Orignal Model | 80/20 | 1600 | 400 | 0.735 |
 | modified Model | 60/40 | 1200 | 800 | **0.76625** |
 
-The accuracy as we can see it increased in the model as shown in the table, and also increased in the validation testing as shown the output above. This is because we have more testing data but more importantly, it might because the number of tests increased may have easy words that the model can predict easily.
+The accuracy as we can see it increased in the model as shown in the table, and also increased in the validation testing as shown in the output above. This is because we have more testing data but more importantly, it might because the number of tests increased may have easy words that the model can predict easily.
 
 ## Part Two
 I have used my own validation reviews as below:
@@ -68,11 +68,11 @@ I have used my own validation reviews as below:
 
 ***Input***
 
-![image](image)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP10/Documentation/i3.JPG)
 
 ***Output***
 
-![image](image)
+![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP10/Documentation/o3.JPG)
 
 I have used the modified model to test them. the statement analysis results were changed due to the different words used in the validation. 
 
