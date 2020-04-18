@@ -73,7 +73,7 @@ Here is the summary of the model after training.
 ![image](https://raw.githubusercontent.com/Dhabbah/CS5560-KDM/master/ICP11/Documentation/9.JPG)
 
 ### Any other observation that you have made
-I notice that when I change the layers the accuracy and loss changed as well. The same thing happened when I changed the epochs number to 50. when I added that it took a little more time, In my end it was fine because I am using GPU, but if a device does not have GPU but instead CPU, it will take longer. 
+I notice that when I change the layers the accuracy and loss changed as well. The same thing happened when I changed the epochs number to 50. While I added that, it took a little more time. Nevertheless, in my end, it was fine because I am using GPU, but if a device does not have GPU but instead CPU, it will take longer. 
 
 In addition, I was comparing the training data with validation data. I found that my model was trained well as shown below:
 
@@ -93,4 +93,4 @@ Finally, I have tested five images; then the model predicted them well.
 That concludes my implementation for ICP 11.  I successfully met all the requirements, and I will continue to learn about the coming classes.
 
 # Reference
-- Source Code ([here](https://github.com/Dhabbah/CS5560-KDM/tree/master/ICP10/Source))
+- Source Code ([here](https://github.com/Dhabbah/CS5560-KDM/blob/master/ICP11/Source/ICP11.ipynb))
