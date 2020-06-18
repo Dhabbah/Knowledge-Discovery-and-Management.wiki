@@ -1,9 +1,3 @@
-# Student Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah | 4 | kmdk2t@mail.umkc.edu |
-
 # Introduction
 This ICP is about using the same tool Protege after taking two abstracts.
 
