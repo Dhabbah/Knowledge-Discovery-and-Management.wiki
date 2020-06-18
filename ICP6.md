@@ -1,9 +1,3 @@
-# Student Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah | 4 | kmdk2t@mail.umkc.edu |
-
 # Introduction
 This ICP is Latent Dirichlet allocation (LDA). It is a model that generates a statistical of observations to illustrate the data similarities.
 
