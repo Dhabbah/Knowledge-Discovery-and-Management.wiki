@@ -1,9 +1,3 @@
-# Student Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah| 4 | kmdk2t@mail.umkc.edu |
-
 # Introduction
 This ICP is an introduction to Spark programming using its functionalities.
 
