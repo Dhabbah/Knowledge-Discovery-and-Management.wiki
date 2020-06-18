@@ -1,9 +1,3 @@
-# Student Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah | 4 | kmdk2t@mail.umkc.edu |
-
 # Introduction
 This ICP is about using python to perform basic sentiment analysis using machine learning like the Naive Bayes classifier.
 
