@@ -1,9 +1,3 @@
-# Student Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah | 4 | kmdk2t@mail.umkc.edu |
-
 # Introduction
 This ICP is about using the tool Protege, which is used for creating ontologies. It is a free platform to construct domain models and knowledge-based applications.  
 
